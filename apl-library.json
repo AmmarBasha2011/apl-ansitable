@@ -1,20 +1,20 @@
 {
-  "name": "ansitable",
-  "package": "ansitable",
-  "version": "1.0.0",
-  "title": "مكتبة ansitable — مكتبة ansitable للغة APL للغة APL",
-  "description": "مكتبة ansitable للغة APL. كلمات عربية للغة APL تلف حزمة ansitable.",
-  "entry": "ansitable_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ansitable"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ansitable"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ansitable"
+ "name": "ansitable",
+ "package": "ansitable",
+ "version": "1.0.0",
+ "title": "مكتبة ansitable للغة APL",
+ "description": "مكتبة ansitable للغة APL. كلمات عربية للغة APL تلف حزمة ansitable.",
+ "entry": "ansitable_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ansitable"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ansitable"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ansitable"
 }
