@@ -3,7 +3,7 @@
  "package": "ansitable",
  "version": "1.0.0",
  "title": "مكتبة ansitable للغة APL",
- "description": "مكتبة ansitable للغة APL. كلمات عربية للغة APL تلف حزمة ansitable.",
+ "description": "عرض الجداول والمصفوفات في الطرفية بأسماء عربية: الأعمدة والحدود والألوان، ومن DataFrame.",
  "entry": "ansitable_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
